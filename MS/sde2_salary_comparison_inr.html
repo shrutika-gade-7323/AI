@@ -1,0 +1,139 @@
+
+<h2 class="sr-only">SDE 2 average salary comparison across countries in Indian Rupees, 2025-2026</h2>
+
+<div style="padding: 1rem 0;">
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 2rem;">
+  <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 1rem; text-align: center;">
+    <div style="font-size: 13px; color: var(--color-text-secondary); margin-bottom: 4px;">🇺🇸 USA</div>
+    <div style="font-size: 20px; font-weight: 500; color: var(--color-text-primary);">₹1.18 Cr</div>
+    <div style="font-size: 11px; color: var(--color-text-tertiary); margin-top: 2px;">~$140K avg</div>
+  </div>
+  <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 1rem; text-align: center;">
+    <div style="font-size: 13px; color: var(--color-text-secondary); margin-bottom: 4px;">🇨🇦 Canada</div>
+    <div style="font-size: 20px; font-weight: 500; color: var(--color-text-primary);">₹91 L</div>
+    <div style="font-size: 11px; color: var(--color-text-tertiary); margin-top: 2px;">~CA$155K avg</div>
+  </div>
+  <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 1rem; text-align: center;">
+    <div style="font-size: 13px; color: var(--color-text-secondary); margin-bottom: 4px;">🇬🇧 UK</div>
+    <div style="font-size: 20px; font-weight: 500; color: var(--color-text-primary);">₹79 L</div>
+    <div style="font-size: 11px; color: var(--color-text-tertiary); margin-top: 2px;">~£70K avg</div>
+  </div>
+  <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 1rem; text-align: center;">
+    <div style="font-size: 13px; color: var(--color-text-secondary); margin-bottom: 4px;">🇦🇺 Australia</div>
+    <div style="font-size: 20px; font-weight: 500; color: var(--color-text-primary);">₹76 L</div>
+    <div style="font-size: 11px; color: var(--color-text-tertiary); margin-top: 2px;">~A$140K avg</div>
+  </div>
+  <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 1rem; text-align: center;">
+    <div style="font-size: 13px; color: var(--color-text-secondary); margin-bottom: 4px;">🇮🇪 Ireland</div>
+    <div style="font-size: 20px; font-weight: 500; color: var(--color-text-primary);">₹63 L</div>
+    <div style="font-size: 11px; color: var(--color-text-tertiary); margin-top: 2px;">~€75K avg</div>
+  </div>
+</div>
+
+<div style="position: relative; width: 100%; height: 320px;">
+  <canvas id="salaryChart" role="img" aria-label="Horizontal bar chart comparing SDE 2 average salaries in INR. USA leads at 1.18 Cr, followed by Canada 91L, UK 79L, Australia 76L, Ireland 63L.">USA: 1.18 Cr, Canada: 91L, UK: 79L, Australia: 76L, Ireland: 63L</canvas>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 12px; font-size: 12px; color: var(--color-text-secondary); justify-content: center;">
+  <span style="display: flex; align-items: center; gap: 4px;"><span style="width: 10px; height: 10px; border-radius: 2px; background: #3266ad; display:inline-block;"></span>Base salary (INR)</span>
+</div>
+
+<div style="margin-top: 2rem; border-top: 0.5px solid var(--color-border-tertiary); padding-top: 1.5rem;">
+  <div style="font-size: 13px; color: var(--color-text-secondary); margin-bottom: 12px; font-weight: 500;">Detailed breakdown</div>
+  <table style="width: 100%; font-size: 13px; border-collapse: collapse;">
+    <thead>
+      <tr style="border-bottom: 0.5px solid var(--color-border-tertiary);">
+        <th style="text-align: left; padding: 6px 8px; font-weight: 500; color: var(--color-text-secondary);">Country</th>
+        <th style="text-align: right; padding: 6px 8px; font-weight: 500; color: var(--color-text-secondary);">Local currency</th>
+        <th style="text-align: right; padding: 6px 8px; font-weight: 500; color: var(--color-text-secondary);">In INR</th>
+        <th style="text-align: right; padding: 6px 8px; font-weight: 500; color: var(--color-text-secondary);">Range (INR)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr style="border-bottom: 0.5px solid var(--color-border-tertiary);">
+        <td style="padding: 8px; color: var(--color-text-primary);">🇺🇸 USA</td>
+        <td style="padding: 8px; text-align: right; color: var(--color-text-secondary);">$118K – $167K</td>
+        <td style="padding: 8px; text-align: right; font-weight: 500; color: var(--color-text-primary);">~₹1.18 Cr</td>
+        <td style="padding: 8px; text-align: right; color: var(--color-text-secondary);">₹99L – ₹1.4 Cr</td>
+      </tr>
+      <tr style="border-bottom: 0.5px solid var(--color-border-tertiary);">
+        <td style="padding: 8px; color: var(--color-text-primary);">🇨🇦 Canada</td>
+        <td style="padding: 8px; text-align: right; color: var(--color-text-secondary);">CA$124K – CA$178K</td>
+        <td style="padding: 8px; text-align: right; font-weight: 500; color: var(--color-text-primary);">~₹91 L</td>
+        <td style="padding: 8px; text-align: right; color: var(--color-text-secondary);">₹72L – ₹1.05 Cr</td>
+      </tr>
+      <tr style="border-bottom: 0.5px solid var(--color-border-tertiary);">
+        <td style="padding: 8px; color: var(--color-text-primary);">🇬🇧 UK</td>
+        <td style="padding: 8px; text-align: right; color: var(--color-text-secondary);">£54K – £91K</td>
+        <td style="padding: 8px; text-align: right; font-weight: 500; color: var(--color-text-primary);">~₹79 L</td>
+        <td style="padding: 8px; text-align: right; color: var(--color-text-secondary);">₹61L – ₹1.07 Cr</td>
+      </tr>
+      <tr style="border-bottom: 0.5px solid var(--color-border-tertiary);">
+        <td style="padding: 8px; color: var(--color-text-primary);">🇦🇺 Australia</td>
+        <td style="padding: 8px; text-align: right; color: var(--color-text-secondary);">A$130K – A$187K</td>
+        <td style="padding: 8px; text-align: right; font-weight: 500; color: var(--color-text-primary);">~₹76 L</td>
+        <td style="padding: 8px; text-align: right; color: var(--color-text-secondary);">₹60L – ₹87L</td>
+      </tr>
+      <tr>
+        <td style="padding: 8px; color: var(--color-text-primary);">🇮🇪 Ireland</td>
+        <td style="padding: 8px; text-align: right; color: var(--color-text-secondary);">€65K – €115K</td>
+        <td style="padding: 8px; text-align: right; font-weight: 500; color: var(--color-text-primary);">~₹63 L</td>
+        <td style="padding: 8px; text-align: right; color: var(--color-text-secondary);">₹55L – ₹96L</td>
+      </tr>
+    </tbody>
+  </table>
+  <div style="margin-top: 12px; font-size: 11px; color: var(--color-text-tertiary);">Exchange rates used (Apr 2026 approx): 1 USD ≈ ₹84 | 1 CAD ≈ ₹59 | 1 GBP ≈ ₹112 | 1 AUD ≈ ₹54 | 1 EUR ≈ ₹90. Figures represent base salary only; total comp (stocks, bonus) can be significantly higher especially in USA & Canada.</div>
+</div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+const isDark = matchMedia('(prefers-color-scheme: dark)').matches;
+const textColor = isDark ? '#ccc' : '#555';
+const gridColor = isDark ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.07)';
+
+new Chart(document.getElementById('salaryChart'), {
+  type: 'bar',
+  data: {
+    labels: ['🇮🇪 Ireland', '🇦🇺 Australia', '🇬🇧 UK', '🇨🇦 Canada', '🇺🇸 USA'],
+    datasets: [{
+      label: 'Avg SDE 2 Salary (₹ Lakh)',
+      data: [63, 76, 79, 91, 118],
+      backgroundColor: ['#5DCAA5','#5DCAA5','#85B7EB','#85B7EB','#378ADD'],
+      borderRadius: 4,
+      barThickness: 28
+    }]
+  },
+  options: {
+    indexAxis: 'y',
+    responsive: true,
+    maintainAspectRatio: false,
+    plugins: {
+      legend: { display: false },
+      tooltip: {
+        callbacks: {
+          label: (ctx) => ` ₹${ctx.raw} Lakh`
+        }
+      }
+    },
+    scales: {
+      x: {
+        min: 0,
+        max: 140,
+        grid: { color: gridColor },
+        ticks: {
+          color: textColor,
+          font: { size: 12 },
+          callback: (v) => `₹${v}L`
+        }
+      },
+      y: {
+        grid: { display: false },
+        ticks: { color: textColor, font: { size: 13 } }
+      }
+    }
+  }
+});
+</script>
